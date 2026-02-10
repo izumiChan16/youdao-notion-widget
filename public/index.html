@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Youdao Widget</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="widget">
+      <header class="topbar">
+        <img class="logo" src="/assets/youdao-logo.png" alt="Youdao" />
+
+        <button class="lang-switch" type="button" aria-label="查询模式">查询</button>
+
+        <div class="search-box">
+          <input
+            id="queryInput"
+            type="text"
+            autocomplete="off"
+            value="hello"
+            placeholder="输入单词"
+            aria-label="查询单词"
+          />
+          <button id="searchBtn" class="icon-btn" type="button" aria-label="查询">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+              <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            </svg>
+          </button>
+          <div id="suggestList" class="suggest-list hidden"></div>
+        </div>
+      </header>
+
+      <section class="content" id="contentArea">
+        <div class="word-header">
+          <h1 id="wordTitle">hello</h1>
+        </div>
+
+        <div class="phonetic-row">
+          <div class="phonetic-pill" id="ukPhonetic">英 / - /</div>
+          <div class="phonetic-pill" id="usPhonetic">美 / - /</div>
+        </div>
+
+        <div class="dict-tab" id="dictTabs">
+          <button class="tab-btn active" type="button" data-tab="simple">简明</button>
+          <button class="tab-btn" type="button" data-tab="collins">柯林斯</button>
+        </div>
+
+        <div id="simplePanel">
+          <div id="senseList" class="sense-list">
+            <div class="sense-item muted">等待查询结果...</div>
+          </div>
+
+          <div id="examTags" class="tag-row"></div>
+          <div id="wordForms" class="form-list"></div>
+        </div>
+
+        <div id="collinsPanel" class="collins-panel hidden">
+          <div class="collins-headline">
+            <span id="collinsHeadword" class="collins-headword">hello</span>
+            <span id="collinsPhonetic" class="collins-phonetic">/ - /</span>
+            <span id="collinsStars" class="collins-stars"></span>
+            <span id="collinsCet" class="collins-cet"></span>
+          </div>
+          <div id="collinsList" class="collins-list"></div>
+          <div id="collinsSource" class="collins-source"></div>
+        </div>
+      </section>
+    </div>
+
+    <script src="/main.js"></script>
+  </body>
+</html>

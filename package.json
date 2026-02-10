@@ -1,0 +1,15 @@
+{
+  "name": "youdao_webdict",
+  "version": "1.0.0",
+  "description": "Simple Youdao web dictionary demo with frontend + backend proxy",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "smoke": "node scripts/smoke-test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
